@@ -21,7 +21,7 @@ export const personalInfo = {
   email: 'praveen1304rgmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/praveen-r-727a03293/',
   linkedinDisplay: 'linkedin.com/in/praveen-r-727a03293',
-  githubUrl: 'https://github.com/praveen1304-hub',q
+  githubUrl: 'https://github.com/praveen1304-hub',
   githubDisplay: 'github.com/praveen1304-hub',
   resumePath: '/resume.pdf',
   location: 'Namakkal, Tamil Nadu, India',
