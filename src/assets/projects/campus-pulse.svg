@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" fill="none">
+  <rect width="400" height="225" fill="#EFF6FF"/>
+  <rect x="16" y="14" width="368" height="197" rx="12" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="2"/>
+  <!-- Top App Banner -->
+  <rect x="16" y="14" width="368" height="62" rx="12" fill="#1E3A8A"/>
+  <rect x="16" y="56" width="368" height="20" fill="#1E3A8A"/>
+  <text x="32" y="38" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">CampusPulse</text>
+  <text x="32" y="54" font-family="Inter, sans-serif" font-size="8.5" fill="#BFDBFE">Discover Tech Fests, Hackathons &amp; Workshops</text>
+  <rect x="292" y="30" width="76" height="22" rx="11" fill="#2563EB"/>
+  <text x="330" y="44" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#FFFFFF">+ Host Event</text>
+
+  <!-- Event Cards Row -->
+  <rect x="28" y="88" width="108" height="110" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="34" y="94" width="96" height="44" rx="6" fill="#2563EB"/>
+  <text x="82" y="120" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">AI Hack 2026</text>
+  <rect x="36" y="146" width="70" height="7" rx="3.5" fill="#10213A"/>
+  <rect x="36" y="159" width="54" height="6" rx="3" fill="#94A3B8"/>
+  <rect x="36" y="174" width="92" height="16" rx="5" fill="#DBEAFE"/>
+  <text x="82" y="185" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#2563EB">Register Now</text>
+
+  <rect x="146" y="88" width="108" height="110" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="152" y="94" width="96" height="44" rx="6" fill="#0EA5E9"/>
+  <text x="200" y="120" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Web Dev Day</text>
+  <rect x="154" y="146" width="74" height="7" rx="3.5" fill="#10213A"/>
+  <rect x="154" y="159" width="58" height="6" rx="3" fill="#94A3B8"/>
+  <rect x="154" y="174" width="92" height="16" rx="5" fill="#DBEAFE"/>
+  <text x="200" y="185" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#2563EB">240 Joined</text>
+
+  <rect x="264" y="88" width="108" height="110" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="270" y="94" width="96" height="44" rx="6" fill="#4F46E5"/>
+  <text x="318" y="120" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Data Summit</text>
+  <rect x="272" y="146" width="68" height="7" rx="3.5" fill="#10213A"/>
+  <rect x="272" y="159" width="52" height="6" rx="3" fill="#94A3B8"/>
+  <rect x="272" y="174" width="92" height="16" rx="5" fill="#DBEAFE"/>
+  <text x="318" y="185" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#2563EB">View Pass</text>
+</svg>

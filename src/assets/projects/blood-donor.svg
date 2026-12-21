@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" fill="none">
+  <rect width="400" height="225" fill="#FFF1F2"/>
+  <rect x="16" y="14" width="368" height="197" rx="12" fill="#FFFFFF" stroke="#FECDD3" stroke-width="2"/>
+  <rect x="16" y="14" width="368" height="28" rx="12" fill="#10213A"/>
+  <rect x="16" y="30" width="368" height="12" fill="#10213A"/>
+  <circle cx="32" cy="28" r="5" fill="#EF4444"/>
+  <text x="44" y="31" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">College Blood Donor Network</text>
+
+  <!-- Blood Group Filter Chips -->
+  <rect x="28" y="52" width="36" height="22" rx="6" fill="#DC2626"/>
+  <text x="46" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">O+</text>
+  <rect x="70" y="52" width="36" height="22" rx="6" fill="#FEE2E2"/>
+  <text x="88" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#B91C1C">A+</text>
+  <rect x="112" y="52" width="36" height="22" rx="6" fill="#FEE2E2"/>
+  <text x="130" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#B91C1C">B+</text>
+  <rect x="154" y="52" width="36" height="22" rx="6" fill="#FEE2E2"/>
+  <text x="172" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#B91C1C">AB-</text>
+  <rect x="274" y="52" width="98" height="22" rx="6" fill="#2563EB"/>
+  <text x="323" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#FFFFFF">Emergency Alert</text>
+
+  <!-- Donor Rows -->
+  <rect x="28" y="84" width="344" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="48" cy="102" r="11" fill="#FEE2E2"/>
+  <text x="48" y="105" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#DC2626">O+</text>
+  <rect x="68" y="94" width="92" height="7" rx="3.5" fill="#10213A"/>
+  <rect x="68" y="106" width="64" height="5" rx="2.5" fill="#94A3B8"/>
+  <rect x="294" y="92" width="66" height="20" rx="6" fill="#DCFCE7"/>
+  <text x="327" y="105" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" font-weight="700" fill="#15803D">Available</text>
+
+  <rect x="28" y="126" width="344" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="48" cy="144" r="11" fill="#FEE2E2"/>
+  <text x="48" y="147" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#DC2626">A+</text>
+  <rect x="68" y="136" width="84" height="7" rx="3.5" fill="#10213A"/>
+  <rect x="68" y="148" width="58" height="5" rx="2.5" fill="#94A3B8"/>
+  <rect x="294" y="134" width="66" height="20" rx="6" fill="#DBEAFE"/>
+  <text x="327" y="147" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" font-weight="700" fill="#2563EB">Connect</text>
+
+  <rect x="28" y="168" width="344" height="32" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="42" y="188" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#B91C1C">Verified Campus Student Donors: 185+ Active</text>
+</svg>

@@ -1,0 +1,554 @@
+/* Compact Laptops (<= 1120px) */
+@media (max-width: 1120px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 54fr) minmax(0, 46fr);
+    gap: 28px;
+  }
+
+  .hero-portrait-stage {
+    max-width: 420px;
+  }
+
+  .hero-portrait-figure {
+    width: 82%;
+    max-width: 348px;
+  }
+
+  .portrait-img {
+    max-height: 440px;
+  }
+
+  .hero-halftone-dots {
+    width: 156px;
+    height: 136px;
+    top: 14%;
+    right: -5%;
+  }
+}
+
+/* Tablet Landscape & Small Laptops (<= 1024px) */
+@media (max-width: 1024px) {
+  .nav-links {
+    gap: 2px;
+    padding: 4px;
+  }
+
+  .nav-link {
+    padding: 7px 10px;
+    font-size: 0.84rem;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .contact-grid {
+    gap: 24px;
+  }
+
+  .hero-portrait-stage {
+    max-width: 380px;
+  }
+
+  .hero-portrait-figure {
+    width: 84%;
+    max-width: 318px;
+  }
+
+  .portrait-img {
+    max-height: 400px;
+  }
+
+  .hero-organic-blob {
+    left: -9%;
+    right: -9%;
+    width: 118%;
+  }
+
+  .hero-halftone-dots {
+    width: 140px;
+    height: 120px;
+    top: 14%;
+    right: -4%;
+  }
+
+  .about-grid {
+    grid-template-columns: minmax(0, 54fr) minmax(0, 46fr);
+    gap: 32px;
+  }
+
+  .about-visual-stage {
+    max-width: 400px;
+  }
+
+  .skills-illustration-box {
+    width: 225px;
+  }
+
+  .projects-grid,
+  .cert-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skills-dock-row {
+    grid-template-columns: 170px 1fr;
+    padding: 20px 22px;
+  }
+
+  .footer-navy-main {
+    gap: 32px;
+  }
+}
+
+/* Tablets Portrait (<= 900px) */
+@media (max-width: 900px) {
+  .desktop-nav,
+  .nav-resume-btn {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  /* Hero */
+  .hero-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding: 36px 0 34px;
+  }
+
+  .hero-content {
+    max-width: 580px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 10px 0 14px;
+  }
+
+  .hero-greeting-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+
+  .hero-title-wrap {
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-title-underline {
+    transform-origin: center center;
+  }
+
+  .hero-bio {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 26px;
+  }
+
+  .hero-cta-row,
+  .hero-meta-row {
+    justify-content: center;
+  }
+
+  .hero-portrait-wrap {
+    order: -1;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 4px 12px 0;
+  }
+
+  .hero-portrait-stage {
+    max-width: 380px;
+    padding-top: 8px;
+  }
+
+  .hero-portrait-figure {
+    width: 82%;
+    max-width: 310px;
+  }
+
+  .portrait-img {
+    max-height: 390px;
+  }
+
+  .hero-organic-blob {
+    left: -8%;
+    right: -8%;
+    width: 116%;
+  }
+
+  .hero-halftone-dots {
+    width: 132px;
+    height: 114px;
+    top: 14%;
+    right: -3%;
+  }
+
+  .hero-name-static,
+  .hero-name-letters {
+    justify-content: center;
+  }
+
+  /* Stats Strip */
+  .stats-strip-shell {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-cell:nth-child(2n)::after {
+    display: none;
+  }
+
+  .stats-cell:nth-child(1),
+  .stats-cell:nth-child(2) {
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  /* About */
+  .about-copy-col {
+    max-width: 100%;
+  }
+
+  .about-visual-col {
+    order: 0;
+    margin-top: 12px;
+    justify-content: center;
+  }
+
+  .about-visual-stage {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  /* Skills */
+  .skills-top-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .skills-illustration-box {
+    width: min(100%, 260px);
+    align-self: center;
+    margin-top: 8px;
+  }
+
+  .skills-dock-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .skills-dock-label-col {
+    padding-right: 0;
+    justify-content: flex-start;
+  }
+
+  /* Section headers */
+  .certs-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Alternating timelines collapse to crisp left-spine */
+  .alt-timeline-spine,
+  .journey-line {
+    left: 20px;
+    transform: none;
+  }
+
+  .alt-timeline-row,
+  .alt-timeline-row--left,
+  .alt-timeline-row--right,
+  .journey-item,
+  .journey-item--left,
+  .journey-item--right {
+    width: 100%;
+    left: 0;
+    padding-left: 58px;
+    padding-right: 0;
+  }
+
+  .alt-timeline-row--left .alt-timeline-node,
+  .alt-timeline-row--right .alt-timeline-node,
+  .journey-item--left .journey-node,
+  .journey-item--right .journey-node {
+    left: 0;
+    right: auto;
+  }
+
+  /* Certifications */
+  .trophy-spotlight {
+    display: none;
+  }
+
+  /* Deep Navy Footer */
+  .footer-navy-main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  .footer-navy-connect {
+    align-items: flex-start;
+  }
+
+  .footer-navy-socials,
+  .footer-navy-nav {
+    justify-content: flex-start;
+  }
+}
+
+/* Mobile Devices (<= 640px) */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  /* Hero */
+  .hero-section {
+    padding: 28px 0 30px;
+  }
+
+  .hero-portrait-wrap {
+    max-width: 100%;
+    padding: 0 4px;
+    margin-bottom: 6px;
+  }
+
+  .hero-portrait-stage {
+    max-width: 310px;
+    padding-top: 6px;
+  }
+
+  .hero-portrait-figure {
+    width: 82%;
+    max-width: 254px;
+  }
+
+  .portrait-img {
+    max-height: 325px;
+  }
+
+  .hero-organic-blob {
+    left: -5%;
+    right: -5%;
+    width: 110%;
+  }
+
+  .hero-halftone-dots {
+    width: 112px;
+    height: 98px;
+    top: 13%;
+    right: -2%;
+  }
+
+  .hero-cta-row {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+    margin-bottom: 26px;
+  }
+
+  .hero-cta-item,
+  .hero-cta-row .btn {
+    width: 100%;
+  }
+
+  .hero-meta-divider {
+    display: none;
+  }
+
+  .hero-meta-row {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  /* Stats Strip */
+  .stats-strip-section {
+    padding: 20px 0 4px;
+  }
+
+  .stats-cell {
+    padding: 22px 18px;
+  }
+
+  .stats-meta-text {
+    display: none;
+  }
+
+  /* About */
+  .about-section {
+    padding: 64px 0;
+  }
+
+  .about-ledger,
+  .contact-form-grid,
+  .case-study-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .about-visual-stage {
+    max-width: 360px;
+    width: 100%;
+    padding: 0;
+  }
+
+  /* Skills */
+  .skills-illustration-box {
+    width: min(100%, 220px);
+    margin-top: 4px;
+  }
+
+  .skills-dock-row {
+    padding: 18px 16px;
+  }
+
+  .skill-tile {
+    width: 100%;
+  }
+
+  /* Grids */
+  .wib-grid,
+  .projects-grid,
+  .cert-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wib-card {
+    padding: 24px 22px;
+  }
+
+  /* Actions */
+  .project-actions {
+    flex-direction: column;
+  }
+
+  .project-actions .btn {
+    width: 100%;
+  }
+
+  /* Timelines & Vision */
+  .alt-timeline-card,
+  .journey-card {
+    padding: 20px;
+  }
+
+  .vision-banner {
+    padding: 24px 22px;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  /* Collaboration CTA */
+  .collab-section {
+    padding: 36px 0;
+  }
+
+  .collab-banner {
+    padding: 46px 24px;
+    border-radius: 22px;
+  }
+
+  .collab-actions {
+    flex-direction: column;
+  }
+
+  .collab-actions .btn {
+    width: 100%;
+  }
+
+  /* Contact */
+  .contact-info-item {
+    flex-wrap: wrap;
+  }
+
+  .contact-copy-btn {
+    margin-left: 56px;
+  }
+
+  .contact-form-card,
+  .modal-panel {
+    padding: 22px 18px;
+  }
+
+  .contact-form-actions {
+    flex-direction: column;
+  }
+
+  .contact-form-whatsapp-btn {
+    width: 100%;
+  }
+
+  /* Deep Navy Footer */
+  .footer-navy {
+    padding: 48px 0 26px;
+  }
+
+  .footer-navy-socials {
+    gap: 10px;
+  }
+
+  .footer-navy-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+
+  .back-to-top-btn {
+    right: 16px;
+    bottom: 16px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Small Mobile Screens (<= 400px) */
+@media (max-width: 400px) {
+  .hero-name {
+    font-size: clamp(2.15rem, 10.6vw, 2.55rem);
+  }
+
+  .hero-name-static,
+  .hero-name-letters {
+    flex-wrap: wrap;
+  }
+
+  .hero-portrait-stage {
+    max-width: 270px;
+  }
+
+  .hero-portrait-figure {
+    width: 84%;
+    max-width: 224px;
+  }
+
+  .portrait-img {
+    max-height: 288px;
+  }
+
+  .hero-halftone-dots {
+    width: 96px;
+    height: 84px;
+  }
+
+  .stats-strip-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-cell::after {
+    display: none;
+  }
+
+  .stats-cell:not(:last-child) {
+    border-bottom: 1px solid #e2e8f0;
+  }
+}
