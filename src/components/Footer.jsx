@@ -136,7 +136,7 @@ export default function Footer() {
           viewport={VIEWPORT_REPEAT}
           transition={{ duration: 0.42, delay: 0.12, ease: MOTION_EASE }}
         >
-          <p className="footer-navy-copyright">&copy; 2026 All Rights Reserved.</p>
+          <p className="footer-navy-copyright">&copy; 2027 All Rights Reserved.</p>
 
           <motion.button
             type="button"
